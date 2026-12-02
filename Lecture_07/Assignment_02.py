@@ -15,17 +15,13 @@ class Car:
             self.current_speed = 0
 
 
-car1=Car("ABC-123",142)
+car1 = Car("ABC-123",142)
 
-print(car1.registration_number)
-print(car1.maximum_speed)
-print(car1.current_speed)
-print(car1.travelled_distance)
 car1.accelerate(30)
-print(car1.current_speed)
+print(f"Current speed of the car: {car1.current_speed}")
 car1.accelerate(70)
-print(car1.current_speed)
+print(f"Current speed of the car:{car1.current_speed}")
 car1.accelerate(50)
-print(car1.current_speed)
+print(f"Current speed of the car:{car1.current_speed}")
 car1.accelerate(-200)
-print(car1.current_speed)
+print(f"Current speed of the car: {car1.current_speed}")

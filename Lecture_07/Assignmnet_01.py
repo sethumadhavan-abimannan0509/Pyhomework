@@ -7,7 +7,7 @@ class Car:
 
 car1=Car("ABC-123",142)
 
-print(car1.registration_number)
-print(car1.maximum_speed)
-print(car1.current_speed)
-print(car1.travelled_distance)
+print(f"Registration number of the car: {car1.registration_number}")
+print(f"Maximum speed of the car: {car1.maximum_speed}")
+print(f"Current speed of the car: {car1.current_speed}")
+print(f"Total travelled distance of the car: {car1.travelled_distance}")
